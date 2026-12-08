@@ -20,21 +20,32 @@ export function validateEntry(entry) {
   if (entry.trim().length === 0) return false;
   if (entry.includes("\n") || entry.includes("\r")) return false;
   if (entry !== entry.trim()) return false;
+  // No control characters and no doubled spaces — the line must be clean,
+  // single-spaced, printable text.
+  if (/[\u0000-\u001F\u007F]/.test(entry)) return false;
+  if (entry.includes("  ")) return false;
   if (!/[A-Za-z]/.test(entry)) return false;
   return true;
 }
 
+export const OUTPUT_FILE = "entry.txt";
+
 export function writeEntry(entry) {
   if (!validateEntry(entry)) {
-    throw new Error("Invalid entry: must be one line, 1–280 chars, no leading/trailing whitespace");
+    throw new Error(`Invalid entry: must be one line, 1–${ENTRY_CAP} chars, no leading/trailing whitespace`);
   }
   const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
-  const outPath = join(outDir, "entry.txt");
+  const outPath = join(outDir, OUTPUT_FILE);
   writeFileSync(outPath, entry, "utf8"); // no trailing newline — exactly one line
+  // Verify the round-trip byte-for-byte: same string AND same byte length,
+  // so no encoding or newline surprise can slip through.
   const roundTrip = readFileSync(outPath, "utf8");
   if (roundTrip !== entry) {
     throw new Error("Write verification failed: entry.txt does not match ENTRY");
+  }
+  if (Buffer.byteLength(roundTrip, "utf8") !== Buffer.byteLength(entry, "utf8")) {
+    throw new Error("Write verification failed: byte length mismatch");
   }
   return outPath;
 }

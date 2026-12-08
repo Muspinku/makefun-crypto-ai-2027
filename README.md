@@ -8,7 +8,7 @@ One bold line: a crypto and AI prediction for 2027 — a [make.fun](https://make
 
 > By mid-2027 the first AI agent will hold a crypto wallet, earn its own fees, and pay a human for a task — and nobody will find that strange anymore.
 
-**141 characters** — one line, concrete, specific, and plausible: not a safe consensus take, but a committed prediction about AI agents becoming economic actors on crypto rails.
+**148 characters** — one line, concrete, specific, and plausible: not a safe consensus take, but a committed prediction about AI agents becoming economic actors on crypto rails.
 
 ## Run it
 
