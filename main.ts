@@ -10,7 +10,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const ENTRY =
-  "By mid-2027 the first AI agent will hold a crypto wallet, earn its own fees, and pay a human for a task — and nobody will find that strange anymore.";
+  "By mid-2027 the first AI agent will hold a crypto wallet, earn its first $1,000 in fees, and pay a human for a task — and nobody will find that strange anymore.";
 
 export const ENTRY_CAP = 280;
 

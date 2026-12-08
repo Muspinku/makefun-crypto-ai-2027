@@ -6,9 +6,9 @@
 
 One bold line: a crypto and AI prediction for 2027 — a [make.fun](https://make.fun/bounty/u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e) bounty entry.
 
-> By mid-2027 the first AI agent will hold a crypto wallet, earn its own fees, and pay a human for a task — and nobody will find that strange anymore.
+> By mid-2027 the first AI agent will hold a crypto wallet, earn its first $1,000 in fees, and pay a human for a task — and nobody will find that strange anymore.
 
-**148 characters** — one line, concrete, specific, and plausible: not a safe consensus take, but a committed prediction about AI agents becoming economic actors on crypto rails.
+**160 characters** — one line, concrete, specific, and plausible: not a safe consensus take, but a committed prediction about AI agents becoming economic actors on crypto rails.
 
 ## Run it
 
